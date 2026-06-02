@@ -21,7 +21,7 @@ Please return:
 3. Gaps I should address honestly
 4. A tailored summary section
 5. 3 project descriptions I could include
-6. Suggestions that are appropriate for a college junior
+6. Suggestions that fit my experience level without overstating my background
 ```
 
 ## Alternate Prompts
@@ -42,7 +42,7 @@ Help me describe this portfolio project in resume language. Focus on problem, to
 
 - Add your real coursework, clubs, internships, and projects.
 - Mark anything that must remain exactly true.
-- Include the role level: internship, entry-level, research assistant, fellowship.
+- Include the role level or opportunity type if it matters.
 
 ## Tips
 

@@ -18,8 +18,9 @@ Please return:
 2. The relevant concept or formula
 3. A step-by-step solution
 4. Where my attempt went wrong, if applicable
-5. A quick check of the answer
-6. A similar practice problem
+5. Why that step was wrong and what reasoning may have led me there
+6. A quick check of the answer
+7. A similar practice problem
 ```
 
 ## Alternate Prompts
@@ -46,4 +47,5 @@ Create 10 practice problems on [topic], increasing from easy to hard, with answe
 
 - Try the problem first, then ask for feedback.
 - Ask why each step is valid.
+- Ask the AI to identify the misconception behind your mistake, not just correct the arithmetic.
 - Use AI-generated practice, but verify solutions.

@@ -9,7 +9,7 @@ Act as a wellness planning assistant, not a doctor. Help me create a safe, reali
 
 Goal: [sleep, exercise, nutrition habits, stress, routine, doctor visit prep]
 Current situation: [details]
-Constraints: [time, equipment, budget, injuries, schedule]
+Constraints: [time, equipment, budget, injuries, schedule, available tracking devices or apps]
 Preferences: [activities, foods, routines]
 
 Please return:
@@ -17,7 +17,7 @@ Please return:
 2. Small habits to start with
 3. Warning signs that require professional help
 4. Questions to ask a doctor, therapist, trainer, or dietitian
-5. Ways to track progress
+5. Ways to track progress using available tools, such as a phone, Apple Watch, smartwatch, fitness app, journal, or calendar
 6. A fallback plan for low-energy days
 ```
 
@@ -38,6 +38,7 @@ Help me build a sleep routine around my schedule. Make it realistic and explain 
 ## Customize
 
 - Include known conditions or restrictions if relevant.
+- Mention any devices or apps you already use, such as Apple Watch, Fitbit, Garmin, phone step tracking, MyFitnessPal, Strava, or a notes app.
 - State your age range only if needed.
 - Say whether you want a habit plan, appointment prep, or general education.
 
